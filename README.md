@@ -1,11 +1,5 @@
-# Orbit Connect для Linux
+# Orbit Connect для Linux переехал
 
-Приложение в области уведомлений Linux показывает:
+[Скачать Orbit Connect для Linux](https://github.com/mas-plansis/orbit-connect/releases/tag/connect-linux-v0.1.15) · [Инструкция по установке](https://github.com/mas-plansis/orbit-connect/tree/apps/linux)
 
-- состояние подключения
-- конечный адрес
-- маршрут устройства
-
-Orbit узнаёт связанное устройство, даже если его частный Wi-Fi адрес изменился, и автоматически восстанавливает настройки подключения.
-
-[Скачать и установить](install/) · [История выпусков](https://github.com/mas-plansis/orbit/releases)
+Последняя переходная версия в этом репозитории 0.1.15. Следующие обновления выходят в [Orbit Connect](https://github.com/mas-plansis/orbit-connect/releases). Если у вас DEB или переносимая версия 0.1.14, один раз установите 0.1.15 вручную.
