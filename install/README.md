@@ -1,9 +1,5 @@
-# Установка Orbit Connect на Linux
+# Orbit Connect для Linux переехал
 
-Выберите пакет для своей системы:
+[Скачать Orbit Connect для Linux](https://github.com/mas-plansis/orbit-connect/releases/tag/connect-linux-v0.1.15) · [Инструкция по установке](https://github.com/mas-plansis/orbit-connect/tree/apps/linux)
 
-- Debian и Ubuntu: `OrbitConnect.deb`
-- Arch Linux: `OrbitConnect.pkg.tar.zst`
-- другие системы: `OrbitConnect.tar.gz`
-
-Контрольные суммы находятся в `SHA256SUMS`.
+Последняя переходная версия в этом репозитории 0.1.15. Следующие обновления выходят в [Orbit Connect](https://github.com/mas-plansis/orbit-connect/releases). Если у вас DEB или переносимая версия 0.1.14, один раз установите 0.1.15 вручную.
